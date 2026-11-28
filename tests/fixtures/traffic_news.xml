@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list>
+  <message>
+    <INCIDENT_NUMBER>IN-26-08706</INCIDENT_NUMBER>
+    <INCIDENT_HEADING_EN>Road Incident</INCIDENT_HEADING_EN>
+    <INCIDENT_DETAIL_EN>Heavy Traffic on Mong Kok Road</INCIDENT_DETAIL_EN>
+    <INCIDENT_LOCATION_EN>Mong Kok Road</INCIDENT_LOCATION_EN>
+    <CurrentStatus>2</CurrentStatus>
+    <ReferenceDate>2026-11-28</ReferenceDate>
+    <AnnouncementDate>2026-11-28</AnnouncementDate>
+    <AnnouncementTime>16:30:00</AnnouncementTime>
+  </message>
+  <message>
+    <INCIDENT_NUMBER>IN-26-08707</INCIDENT_NUMBER>
+    <INCIDENT_HEADING_EN>Road Closure</INCIDENT_HEADING_EN>
+    <INCIDENT_DETAIL_EN>Temporary closure of Nathan Road</INCIDENT_DETAIL_EN>
+    <INCIDENT_LOCATION_EN>Nathan Road</INCIDENT_LOCATION_EN>
+    <CurrentStatus>1</CurrentStatus>
+    <ReferenceDate>2026-11-28</ReferenceDate>
+  </message>
+</list>

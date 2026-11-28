@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>BUS_ONLY_LANE_Layer</name>
+    <Placemark>
+      <name>0700-1000</name>
+      <LineString>
+        <coordinates>114.17,22.32,0 114.18,22.33,0</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>0730-0930</name>
+      <LineString>
+        <coordinates>114.19,22.34,0 114.20,22.35,0</coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

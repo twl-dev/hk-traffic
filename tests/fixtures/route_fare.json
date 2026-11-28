@@ -1,0 +1,45 @@
+{
+  "routeList": {
+    "1+1+CHUK YUEN ESTATE+STAR FERRY": {
+      "co": ["kmb"],
+      "route": "1",
+      "bound": {"kmb": "O"},
+      "orig": {"en": "CHUK YUEN ESTATE", "zh": "竹園邨"},
+      "dest": {"en": "STAR FERRY", "zh": "尖沙咀碼頭"},
+      "fares": ["6.7", "6.7", "5.8", "5.8"],
+      "faresHoliday": null,
+      "stops": {"kmb": ["A1", "A2", "A3", "A4"]},
+      "freq": {}
+    },
+    "1+2+STAR FERRY+CHUK YUEN ESTATE": {
+      "co": ["kmb"],
+      "route": "1",
+      "bound": {"kmb": "I"},
+      "orig": {"en": "STAR FERRY", "zh": "尖沙咀碼頭"},
+      "dest": {"en": "CHUK YUEN ESTATE", "zh": "竹園邨"},
+      "fares": ["5.8", "6.7"],
+      "faresHoliday": null,
+      "stops": {"kmb": ["A4", "A1"]},
+      "freq": {}
+    },
+    "1+1+Central+Happy Valley": {
+      "co": ["ctb"],
+      "route": "1",
+      "bound": {"ctb": "O"},
+      "orig": {"en": "Central", "zh": "中環"},
+      "dest": {"en": "Happy Valley", "zh": "跑馬地"},
+      "fares": ["4.2", "4.2"],
+      "faresHoliday": null,
+      "stops": {"ctb": ["C001", "C002"]},
+      "freq": {}
+    }
+  },
+  "stopList": {
+    "A1": {"location": {"lat": 22.345, "lng": 114.192}, "name": {"en": "Chuk Yuen Estate", "zh": "竹園邨"}},
+    "A2": {"location": {"lat": 22.340, "lng": 114.190}, "name": {"en": "Stop Two", "zh": "第二站"}},
+    "A3": {"location": {"lat": 22.335, "lng": 114.185}, "name": {"en": "Stop Three", "zh": "第三站"}},
+    "A4": {"location": {"lat": 22.330, "lng": 114.180}, "name": {"en": "Star Ferry", "zh": "尖沙咀碼頭"}},
+    "C001": {"location": {"lat": 22.281, "lng": 114.158}, "name": {"en": "Central Pier", "zh": "中環碼頭"}},
+    "C002": {"location": {"lat": 22.282, "lng": 114.170}, "name": {"en": "Admiralty", "zh": "金鐘"}}
+  }
+}

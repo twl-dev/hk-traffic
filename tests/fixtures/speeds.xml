@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<raw_speed_volume_list>
+  <date>2026-11-28</date>
+  <periods>
+    <period>
+      <period_from>17:14:00</period_from>
+      <period_to>17:14:30</period_to>
+      <detectors>
+        <detector>
+          <detector_id>AID01101</detector_id>
+          <direction>South East</direction>
+          <lanes>
+            <lane>
+              <lane_id>Fast Lane</lane_id>
+              <speed>86</speed>
+              <occupancy>2</occupancy>
+              <volume>4</volume>
+              <valid>Y</valid>
+            </lane>
+            <lane>
+              <lane_id>Slow Lane</lane_id>
+              <speed>8</speed>
+              <occupancy>1</occupancy>
+              <volume>2</volume>
+              <valid>Y</valid>
+            </lane>
+          </lanes>
+        </detector>
+        <detector>
+          <detector_id>AID01102</detector_id>
+          <direction>North West</direction>
+          <lanes>
+            <lane>
+              <lane_id>Fast Lane</lane_id>
+              <speed>65</speed>
+              <valid>Y</valid>
+            </lane>
+          </lanes>
+        </detector>
+        <detector>
+          <detector_id>AID99999</detector_id>
+          <lanes>
+            <lane>
+              <speed>50</speed>
+              <valid>N</valid>
+            </lane>
+          </lanes>
+        </detector>
+      </detectors>
+    </period>
+  </periods>
+</raw_speed_volume_list>

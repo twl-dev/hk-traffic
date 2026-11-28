@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<segment_speed_list>
+  <date>2026-11-28</date>
+  <time>18:25:00</time>
+  <irn_version>20221210</irn_version>
+  <segments>
+    <segment>
+      <segment_id>103495</segment_id>
+      <speed>73.5</speed>
+      <valid>Y</valid>
+    </segment>
+    <segment>
+      <segment_id>105500</segment_id>
+      <speed>34.5</speed>
+      <valid>Y</valid>
+    </segment>
+    <segment>
+      <segment_id>105697</segment_id>
+      <speed>50</speed>
+      <valid>N</valid>
+    </segment>
+  </segments>
+</segment_speed_list>
